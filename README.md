@@ -38,6 +38,7 @@ Curated list of #awesome Artificial Intelligence (#AI), Machine Learning (#ML) a
 ## Local Inference
 
 * [ONNX](https://onnxruntime.ai/docs/get-started/with-java.html)
+  * [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - Joint NER, relation, and Schema.org JSON-LD extractor in pure Java 17+ #NLP #ONNX
 * Llama
   * https://github.com/ggml-org/llama.cpp
     * https://github.com/kherud/java-llama.cpp
